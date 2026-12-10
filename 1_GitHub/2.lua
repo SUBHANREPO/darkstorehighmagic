@@ -47,8 +47,8 @@ end
 -- ============================================================================
 _G.g_subhan_MagicConfig = _G.g_subhan_MagicConfig or {
     Enabled        = true,
-    Head           = 1.76,
-    Body           = 1.35,
+    Head           = 1.96,
+    Body           = 1.45,
     Legs           = 1.11,
     LongRangeBoost = true,
     ProneBoost     = true,
